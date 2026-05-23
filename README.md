@@ -40,7 +40,7 @@ A basic CPU implementation in Verilog HDL, simulated using ModelSim. The CPU sup
 
 
 
-!\[Instruction Set and Memory Contents](images/instruction\_set.png)
+![Instruction Set and Memory Contents](images/instruction_set.png)
 
 \---
 
